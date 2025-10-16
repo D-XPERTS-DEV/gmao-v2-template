@@ -1,0 +1,215 @@
+{
+  "common": {
+    "noData": "Pas de données",
+    "author": "Auteur",
+    "view": "Aperçu",
+    "edit": "Modifier",
+    "errors": {
+      "serverErrorTitle": "Erreur du serveur",
+      "defaultErrorMessage": "Désolé, une erreur serveur est survenue lors du traitement de votre demande."
+    },
+    "form": {
+      "status": "Statut actif",
+      "statusLabel": "Statut"
+    },
+    "select": {
+      "noResults": "Aucune donnée trouvée",
+      "searchPlaceholder": "Rechercher..."
+    },
+    "table": {
+      "actions": "Actions",
+      "status": {
+        "label": "Statut",
+        "active": "Actif",
+        "inactive": "Inactif"
+      }
+    },
+    "datatable": {
+      "noDataAvailable": "Aucune donnée disponible",
+      "rowsPerPage": "Lignes par page",
+      "dropdownAll": "Tout",
+      "paginationInfo": "{from} - {to} sur {total}"
+    },
+    "buttons": {
+      "create": "Créer",
+      "save": "Enregistrer",
+      "processing": "En cours...",
+      "delete": "Supprimer",
+      "errorRetry": "Réessayer"
+    },
+    "modal": {
+      "buttons": {
+        "create": "Créer",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "close": "Fermer",
+        "viewDetails": "Voir les détails",
+        "delete": "Supprimer"
+      }
+    },
+    "sweetalert": {
+      "showConfirm": {
+        "title": "Êtes-vous sûr ?",
+        "message": "Cette action est irréversible.",
+        "confirmButtonText": "Oui, supprimer",
+        "cancelButtonText": "Annuler"
+      },
+      "showConfirmValidation": {
+        "title": "Confirmation",
+        "message": "Êtes-vous sûr de vouloir continuer ?",
+        "confirmButtonText": "Confirmer",
+        "cancelButtonText": "Annuler"
+      },
+      "showErrorModal": {
+        "title": "Erreur",
+        "message": "Une erreur inattendue s'est produite. Veuillez réessayer.",
+        "confirmButtonText": "Fermer"
+      },
+      "actions": {
+        "confirmDelete": "Êtes-vous sûr de vouloir supprimer cet élément ?",
+        "confirmDeleteSelected": "Êtes-vous sûr de vouloir supprimer les éléments sélectionnés ?"
+      }
+    }
+  },
+  "header": {
+    "profile": {
+      "myProfile": "Mon profil",
+      "accountSettings": "Paramètres du compte",
+      "logout": "Se déconnecter"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "settings": {
+      "title": "Paramètres",
+      "users": "Utilisateurs"
+    }
+  },
+  "dashboard": {
+    "pageTitle": "Dashboard"
+  },
+  "settings": {
+    "user": {
+      "pageTitle": "Paramètres - Utilisateurs",
+      "breadTitle": "Utilisateurs",
+      "breadActive": "Utilisateurs",
+      "btnAdd": "Nouvel utilisateur",
+      "modalTitleCreation": "Enregistrement de nouvel utilisateur",
+      "modalTitleModification": "Modification d'un utilisateur",
+      "modalTitleOverview": "Aperçu d'un utilisateur",
+      "form": {
+        "firstName": "Prénom",
+        "firstNamePlaceholder": "Entrez le prénom",
+        "lastName": "Nom",
+        "lastNamePlaceholder": "Entrez le nom",
+        "phone": "Téléphone",
+        "phonePlaceholder": "Numéro de téléphone",
+        "email": "Email",
+        "emailPlaceholder": "Adresse email",
+        "lang": "Langue",
+        "langPlaceholder": "Langue préférée",
+        "password": "Mot de passe",
+        "passwordPlaceholder": "Entrez le mot de passe",
+        "passwordConfirmation": "Confirmation du mot de passe",
+        "passwordConfirmationPlaceholder": "Confirmez le mot de passe"
+      },
+      "table": {
+        "name": "Nom",
+        "phone": "Téléphone",
+        "email": "Email",
+        "lang": "Langue"
+      }
+    }
+  },
+  "notAuthorized": {
+    "pageTitle": "404 - Accès non autorisé",
+    "title": "Accès non autorisé",
+    "code": "403",
+    "description": "Oups ! Vous n'avez pas la permission d'accéder à cette page.",
+    "btnBack": "Retour",
+    "btnHome": "Accueil"
+  },
+  "notFound": {
+    "pageTitle": "404 - Page non trouvée",
+    "title": "Page non trouvée",
+    "code": "404",
+    "description": "Oups ! La page que vous recherchez est introuvable.",
+    "btnBack": "Retour",
+    "btnHome": "Accueil"
+  },
+  "login": {
+    "pageTitle": "Connexion",
+    "title": "Connexion",
+    "subtitle": "Entrez votre email et votre mot de passe pour vous connecter !",
+    "form": {
+      "email": "Email",
+      "emailPlaceholder": "Entrez votre email",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "Entrez votre mot de passe",
+      "forgotPasswordLink": "Mot de passe oublié ?",
+      "btnSubmit": "Connexion"
+    },
+    "failed": "Une erreur s'est produite lors de la connexion. Veuillez vérifier vos identifiants et réessayer."
+  },
+  "forgotPassword": {
+    "pageTitle": "Mot de passe oublié",
+    "title": "Mot de passe oublié",
+    "subtitle": "Saisissez votre adresse email et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
+    "form": {
+      "email": "Email",
+      "emailPlaceholder": "Entrez votre email",
+      "btnSubmit": "Envoyer le lien",
+      "backToLogin": "Retour à la connexion"
+    },
+    "failed": "Une erreur s'est produite lors du traitement. Veuillez réessayer plus tard."
+  },
+  "resetPassword": {
+    "pageTitle": "Réinitialiser le mot de passe",
+    "title": "Réinitialiser le mot de passe",
+    "subtitle": "Veuillez définir votre nouveau mot de passe ci-dessous.",
+    "form": {
+      "email": "Email",
+      "emailPlaceholder": "Entrez votre email",
+      "password": "Nouveau mot de passe",
+      "passwordPlaceholder": "Entrez votre nouveau mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "confirmPasswordPlaceholder": "Confirmez votre nouveau mot de passe",
+      "btnSubmit": "Réinitialiser",
+      "backToLogin": "Retour à la connexion"
+    }
+  },
+  "profile": {
+    "pageTitle": "Mon profil",
+    "breadTitle": "Mon profil",
+    "breadActive": "Mise à jour de mon profil",
+    "sections": {
+      "personalInformation": "Informations personnelles",
+      "professionalInformation": "Informations professionnelles",
+      "security": "Sécurité"
+    },
+    "form": {
+      "firstName": "Prénom",
+      "firstNamePlaceholder": "Entrez le prénom",
+      "lastName": "Nom",
+      "lastNamePlaceholder": "Entrez le nom",
+      "email": "Email",
+      "emailPlaceholder": "Entrez l'email",
+      "phone": "Téléphone",
+      "phonePlaceholder": "Entrez le téléphone",
+      "lang": "Langue",
+      "langPlaceholder": "Choisissez la langue",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "Entrez le mot de passe",
+      "passwordConfirm": "Confirmation du mot de passe",
+      "passwordConfirmPlaceholder": "Confirmez le mot de passe",
+      "jobTitle": "Poste",
+      "jobTitlePlaceholder": "Entrez le poste",
+      "floor": "Étage",
+      "floorPlaceholder": "Entrez le numéro de l'étage",
+      "office": "Bureau",
+      "officePlaceholder": "Entrez le numéro de bureau",
+      "structure": "Structure",
+      "structurePlaceholder": "Structure assignée"
+    }
+  }
+}
